@@ -1,0 +1,3 @@
+Welcome to the docutils-js wiki!
+
+Obviously this wiki is in restructured text, and i'm happy to see that its an existing option. That saves me from having to advocate to GitHub for it!
